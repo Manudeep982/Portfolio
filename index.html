@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boddireddy Manudeep Reddy | Machine Learning Engineer</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Portfolio of Boddireddy Manudeep Reddy, a Machine Learning Engineer specializing in predictive modeling, deep learning, and intelligent systems. View projects, skills, certifications, and experience.">
+    <meta name="keywords" content="Machine Learning, AI, Deep Learning, Python, XGBoost, Predictive Modeling, Portfolio, Boddireddy Manudeep Reddy">
+    <meta name="author" content="Boddireddy Manudeep Reddy">
+    
+    <!-- Google Fonts: Outfit & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased min-h-screen relative text-neutral-300">
+    <!-- Radial Background Glow -->
+    <div class="fixed inset-0 -z-10 bg-radial-glow"></div>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="container mx-auto px-6 md:px-12 flex items-center justify-between">
+            <a aria-label="Home" href="#" class="nav-logo">
+                <span class="text-gradient">Manudeep.</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-2" id="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="https://drive.google.com/file/d/1jEpOAuZWEbHrAL5JP1ensjmD8tRL36Gh/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="nav-resume-btn">Credentials ↗</a>
+            </nav>
+
+            <button class="mobile-toggle-btn md:hidden" id="mobile-toggle" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="flex flex-col min-h-screen">
+        <!-- Hero Section -->
+        <section class="hero-section min-h-screen flex items-center pt-20 relative overflow-hidden" id="home">
+            <div class="container mx-auto px-6 md:px-12 z-10">
+                <div class="max-w-3xl flex-grow">
+                    <div class="hero-badge mb-4">
+                        <span class="pulse-indicator"></span> Ready for Deployments
+                    </div>
+                    <h1 class="hero-title font-bold text-white mb-4 leading-tight">
+                        Boddireddy Manudeep <span class="text-gradient">Reddy</span>
+                    </h1>
+                    <h2 class="hero-subtitle mb-6 text-cyan-accent">
+                        Machine Learning Engineer
+                    </h2>
+                    <p class="hero-description text-neutral-300 mb-8 leading-relaxed">
+                        Developing and deploying robust machine learning pipelines, predictive engines, and AI algorithms. Driven by optimization, high-accuracy model ensembles, and productionizing predictive analytics.
+                    </p>
+                    <div class="flex gap-4 mb-8 hero-buttons-row">
+                        <a href="#projects" class="btn btn-primary btn-explore">
+                            Explore Projects <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary btn-touch">
+                            Get In Touch <i class="fa-regular fa-envelope ml-2"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Social icons row placed at the bottom of the left column -->
+                    <div class="hero-socials-row flex gap-3">
+                        <a href="https://github.com/Manudeep982" target="_blank" rel="noopener noreferrer" class="social-box" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/manudeepreddy-boddireddy-8b5960302/" target="_blank" rel="noopener noreferrer" class="social-box" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://leetcode.com/u/Manudeep12/" target="_blank" rel="noopener noreferrer" class="social-box" title="Leetcode"><i class="fa-solid fa-code"></i></a>
+                        <a href="mailto:manudeepreddy5678@gmail.com" class="social-box" title="Email"><i class="fa-regular fa-envelope"></i></a>
+                        <a href="tel:+91-9177800030" class="social-box" title="Phone"><i class="fa-solid fa-phone"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 01: About Me -->
+        <section id="about" class="py-24 relative section-scroll-spy">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="mb-16 md:w-2/3">
+                    <h2 class="section-title text-white font-bold flex items-center">
+                        <span class="text-gradient mr-4">01.</span> About Me
+                        <div class="section-title-line flex-grow ml-8"></div>
+                    </h2>
+                    <p class="text-neutral-300 text-lg leading-relaxed mt-6">
+                        I am a Computer Science student currently pursuing my B.Tech at SR University, specializing in <strong>Artificial Intelligence and Machine Learning (AIML)</strong> with a cumulative GPA of 8.5/10. I build robust machine learning pipelines, predictive engines, and data analytics architectures, translating complex operational data into high-performance predictions.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="glass-card hover-y transition-all">
+                        <i class="fa-solid fa-brain card-icon text-blue-400"></i>
+                        <h3 class="text-white font-bold text-lg mb-2">Machine Learning</h3>
+                        <p class="text-neutral-400 text-sm leading-relaxed">Developing highly accurate predictive models, specializing in regression, classification, and ensemble pipelines (XGBoost).</p>
+                    </div>
+                    <div class="glass-card hover-y transition-all">
+                        <i class="fa-solid fa-chart-simple card-icon text-violet-400"></i>
+                        <h3 class="text-white font-bold text-lg mb-2">Exploratory Data Analysis</h3>
+                        <p class="text-neutral-400 text-sm leading-relaxed">Performing telemetry analytics and feature engineering, with experience processing over 900k+ sensor datasets.</p>
+                    </div>
+                    <div class="glass-card hover-y transition-all">
+                        <i class="fa-solid fa-square-poll-vertical card-icon text-cyan-400"></i>
+                        <h3 class="text-white font-bold text-lg mb-2">Predictive Analytics</h3>
+                        <p class="text-neutral-400 text-sm leading-relaxed">Optimizing CTR behaviors and forecasting industrial energy metrics to drive campaign efficiency and grid operations.</p>
+                    </div>
+                    <div class="glass-card hover-y transition-all">
+                        <i class="fa-solid fa-laptop-code card-icon text-emerald-400"></i>
+                        <h3 class="text-white font-bold text-lg mb-2">Core Engineering</h3>
+                        <p class="text-neutral-400 text-sm leading-relaxed">Strong foundation in Python programming, SQL databases, Git source control, and algorithm design.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 02: Technical Skills -->
+        <section id="skills" class="py-24 bg-[#070707] relative section-scroll-spy">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="mb-16 md:w-2/3">
+                    <h2 class="section-title text-white font-bold flex items-center">
+                        <span class="text-gradient mr-4">02.</span> Technical Skills
+                        <div class="section-title-line flex-grow ml-8"></div>
+                    </h2>
+                    <p class="text-neutral-400 text-sm mt-4">
+                        Skills grouped by domain and proficiency level: 
+                        <span class="text-white font-semibold ml-2">Advanced</span> · 
+                        <span class="text-neutral-400 ml-2">Intermediate</span> · 
+                        <span class="text-neutral-600 ml-2">Familiar</span>
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Languages -->
+                    <div class="glass-card border-top-blue">
+                        <h3 class="card-subtitle text-neutral-500 uppercase tracking-widest text-xs font-semibold mb-6">Programming Languages</h3>
+                        <div class="skill-group">
+                            <div class="skill-level-row">
+                                <span class="indicator bg-white"></span>
+                                <span class="level-label text-neutral-500">Advanced</span>
+                            </div>
+                            <div class="badge-row flex flex-wrap gap-2">
+                                <span class="badge badge-blue">Python</span>
+                            </div>
+                            <div class="skill-level-row mt-4">
+                                <span class="indicator bg-neutral-400"></span>
+                                <span class="level-label text-neutral-500">Intermediate</span>
+                            </div>
+                            <div class="badge-row flex flex-wrap gap-2">
+                                <span class="badge badge-blue">C</span>
+                                <span class="badge badge-blue">SQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Machine Learning & Databases -->
+                    <div class="glass-card border-top-violet">
+                        <h3 class="card-subtitle text-neutral-500 uppercase tracking-widest text-xs font-semibold mb-6">AI & Machine Learning</h3>
+                        <div class="skill-group">
+                            <div class="skill-level-row">
+                                <span class="indicator bg-white"></span>
+                                <span class="level-label text-neutral-500">Advanced</span>
+                            </div>
+                            <div class="badge-row flex flex-wrap gap-2">
+                                <span class="badge badge-violet">Machine Learning</span>
+                                <span class="badge badge-violet">XGBoost</span>
+                                <span class="badge badge-violet">Regression Modeling</span>
+                                <span class="badge badge-violet">Feature Engineering</span>
+                            </div>
+                            <div class="skill-level-row mt-4">
+                                <span class="indicator bg-neutral-400"></span>
+                                <span class="level-label text-neutral-500">Intermediate</span>
+                            </div>
+                            <div class="badge-row flex flex-wrap gap-2">
+                                <span class="badge badge-violet">Deep Learning</span>
+                                <span class="badge badge-violet">EDA Analytics</span>
+                                <span class="badge badge-violet">MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Web -->
+                    <div class="glass-card border-top-cyan">
+                        <h3 class="card-subtitle text-neutral-500 uppercase tracking-widest text-xs font-semibold mb-6">Tools & Workflows</h3>
+                        <div class="skill-group">
+                            <div class="skill-level-row">
+                                <span class="indicator bg-white"></span>
+                                <span class="level-label text-neutral-500">Advanced</span>
+                            </div>
+                            <div class="badge-row flex flex-wrap gap-2">
+                                <span class="badge badge-cyan">Git</span>
+                                <span class="badge badge-cyan">GitHub</span>
+                                <span class="badge badge-cyan">Visual Studio Code</span>
+                                <span class="badge badge-cyan">Google Colab</span>
+                            </div>
+                            <div class="skill-level-row mt-4">
+                                <span class="indicator bg-neutral-400"></span>
+                                <span class="level-label text-neutral-500">Intermediate</span>
+                            </div>
+                            <div class="badge-row flex flex-wrap gap-2">
+                                <span class="badge badge-cyan">HTML5</span>
+                                <span class="badge badge-cyan">CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 03: Experience & Education -->
+        <section id="experience" class="py-24 relative section-scroll-spy">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="mb-16 md:w-2/3">
+                    <h2 class="section-title text-white font-bold flex items-center">
+                        <span class="text-gradient mr-4">03.</span> Experience &amp; Education
+                        <div class="section-title-line flex-grow ml-8"></div>
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                    <!-- Work Experience -->
+                    <div>
+                        <h3 class="timeline-header text-2xl font-bold text-white mb-8 flex items-center">
+                            <i class="fa-solid fa-briefcase text-blue-400 mr-3"></i> Work Experience
+                        </h3>
+                        <div class="timeline-vertical-line ml-4 pl-8 space-y-12">
+                            <div class="timeline-node relative">
+                                <span class="timeline-dot-indicator bg-blue-500"></span>
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-2">
+                                    <h4 class="text-xl font-bold text-white">Machine Learning Intern</h4>
+                                    <span class="timeline-date text-neutral-400 text-sm flex items-center mt-1 sm:mt-0">
+                                        <i class="fa-regular fa-calendar mr-2"></i> Aug 2025 – Oct 2025
+                                    </span>
+                                </div>
+                                <h5 class="timeline-sub-company text-violet-400 font-medium mb-4">EDIGLOBE · Pune, India (Virtual)</h5>
+                                <ul class="timeline-bullets list-disc list-inside text-neutral-300 space-y-2 text-sm leading-relaxed">
+                                    <li>Analyzed 900k+ wind turbine operational telemetry sensor records using multi-variable EDA, preprocessing, and engineered features.</li>
+                                    <li>Built and optimized regression models (Linear Regression, XGBoost), achieving <strong>90% prediction accuracy</strong>.</li>
+                                    <li>Pioneered an end-to-end forecasting pipeline employing XGBoost, improving energy forecasting precision by <strong>3%</strong>.</li>
+                                </ul>
+                                <div class="timeline-actions mt-4">
+                                    <a href="https://drive.google.com/file/d/1jEpOAuZWEbHrAL5JP1ensjmD8tRL36Gh/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="timeline-cert-btn">
+                                        View Internship Letter <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education -->
+                    <div>
+                        <h3 class="timeline-header text-2xl font-bold text-white mb-8 flex items-center">
+                            <i class="fa-solid fa-graduation-cap text-violet-400 mr-3"></i> Education
+                        </h3>
+                        <div class="timeline-vertical-line ml-4 pl-8 space-y-12">
+                            <div class="timeline-node relative">
+                                <span class="timeline-dot-indicator bg-violet-500"></span>
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-2">
+                                    <h4 class="text-xl font-bold text-white">B.Tech in Computer Science</h4>
+                                    <span class="timeline-date text-neutral-400 text-sm flex items-center mt-1 sm:mt-0">
+                                        <i class="fa-regular fa-calendar mr-2"></i> 2023 – 2027
+                                    </span>
+                                </div>
+                                <h5 class="timeline-sub-company text-blue-400 font-medium mb-4">SR University · Warangal, Telangana</h5>
+                                <ul class="timeline-bullets list-disc list-inside text-neutral-300 space-y-2 text-sm leading-relaxed">
+                                    <li>Specialization: Artificial Intelligence and Machine Learning (AIML)</li>
+                                    <li>Cumulative GPA: <strong>8.5 / 10.0</strong></li>
+                                    <li>Coursework in advanced algorithms, databases, data analysis, and predictive modeling.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 04: Featured Projects -->
+        <section id="projects" class="py-24 bg-[#070707] relative section-scroll-spy">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="mb-16 md:w-2/3">
+                    <h2 class="section-title text-white font-bold flex items-center">
+                        <span class="text-gradient mr-4">04.</span> Featured Projects
+                        <div class="section-title-line flex-grow ml-8"></div>
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Project 1 -->
+                    <div class="project-glass-card group flex flex-col h-full">
+
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-blue-400 transition-colors">Wind Turbine Power Output Prediction</h3>
+                            <p class="text-neutral-300 mb-6 flex-grow text-sm leading-relaxed">
+                                Engineered a regression modeling pipeline to explore large-scale telemetry data, clean sensor outliers, and train ensemble algorithms (XGBoost) to predict wind turbine power output with ~90% accuracy.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-8">
+                                <span class="tag-badge">Python</span>
+                                <span class="tag-badge">XGBoost</span>
+                                <span class="tag-badge">Ensemble Modeling</span>
+                                <span class="tag-badge">EDA</span>
+                            </div>
+                            <div class="flex items-center space-x-6">
+                                <a href="https://github.com/Manudeep982/Major-Project.git" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                                    <i class="fa-brands fa-github mr-2"></i> Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-glass-card group flex flex-col h-full">
+
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-violet-400 transition-colors">Mobile Price Prediction</h3>
+                            <p class="text-neutral-300 mb-6 flex-grow text-sm leading-relaxed">
+                                Implemented Logistic Regression and K-Nearest Neighbors (KNN) classifiers to group mobile devices into pricing tiers based on hardware specifications, applying feature selection to achieve ~76% consistency.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-8">
+                                <span class="tag-badge">Python</span>
+                                <span class="tag-badge">KNN</span>
+                                <span class="tag-badge">Logistic Regression</span>
+                                <span class="tag-badge">Scikit-Learn</span>
+                            </div>
+                            <div class="flex items-center space-x-6">
+                                <a href="https://github.com/Manudeep982/SML-PROJ.git" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                                    <i class="fa-brands fa-github mr-2"></i> Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-glass-card group flex flex-col h-full">
+
+                        <div class="p-8 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-cyan-400 transition-colors">CTR Optimization</h3>
+                            <p class="text-neutral-300 mb-6 flex-grow text-sm leading-relaxed">
+                                Developed a logistic regression classifier targeting ad click behavior, preprocessing user demographics and engagement indices to build an 89% accurate targeting engine.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-8">
+                                <span class="tag-badge">Python</span>
+                                <span class="tag-badge">Logistic Regression</span>
+                                <span class="tag-badge">Data Preprocessing</span>
+                                <span class="tag-badge">Click Analytics</span>
+                            </div>
+                            <div class="flex items-center space-x-6">
+                                <a href="https://github.com/Manudeep982/ediglobe.git" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                                    <i class="fa-brands fa-github mr-2"></i> Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 05: Certifications -->
+        <section id="certifications" class="py-24 relative section-scroll-spy">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="mb-16 md:w-2/3">
+                    <h2 class="section-title text-white font-bold flex items-center">
+                        <span class="text-gradient mr-4">05.</span> Certifications
+                        <div class="section-title-line flex-grow ml-8"></div>
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                    <div class="glass-card cert-card text-center group cursor-default">
+                        <i class="fa-solid fa-certificate cert-icon text-blue-400 mb-4 transition-transform group-hover:scale-110"></i>
+                        <h3 class="text-xl font-bold text-white mb-2">Machine Learning Virtual Internship</h3>
+                        <p class="text-neutral-300 text-sm mb-4">Ediglobe · Aug 2025 - Oct 2025</p>
+                        <a href="https://drive.google.com/file/d/1HCl7vCI2njv38NpThxfM_-xCfH7RkO6H/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-verify-btn">
+                            Verify Certificate <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="glass-card cert-card text-center group cursor-default">
+                        <i class="fa-solid fa-cloud cert-icon text-violet-400 mb-4 transition-transform group-hover:scale-110"></i>
+                        <h3 class="text-xl font-bold text-white mb-2">Microsoft Azure</h3>
+                        <p class="text-neutral-300 text-sm mb-4">Microsoft · September 2025</p>
+                        <a href="https://drive.google.com/file/d/1MG5BBjobM0SerR3K5PezUGsrbqNS-vkE/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-verify-btn">
+                            Verify Certificate <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 06: Contact -->
+        <section id="contact" class="py-24 bg-[#070707] relative section-scroll-spy">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="mb-16 md:w-2/3">
+                    <h2 class="section-title text-white font-bold flex items-center">
+                        <span class="text-gradient mr-4">06.</span> Contact Me
+                        <div class="section-title-line flex-grow ml-8"></div>
+                    </h2>
+                </div>
+
+                <div class="contact-layout-container items-start">
+                    <div class="contact-info-panel">
+                        <h3 class="text-3xl font-bold text-white mb-6">Let's build something intelligent.</h3>
+                        <p class="text-neutral-400 text-base leading-relaxed mb-8">
+                            I am open to exploring full-time opportunities, internship terms, research collaborations, or consulting roles. Connect with me using the direct channels or form below.
+                        </p>
+                        
+                        <div class="space-y-6">
+                            <a href="mailto:manudeepreddy5678@gmail.com" class="contact-channel-card">
+                                <div class="channel-icon-box"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span class="channel-label-text block text-neutral-500 text-xs uppercase tracking-wider">Email Me</span>
+                                    <span class="channel-val-text font-semibold text-white">manudeepreddy5678@gmail.com</span>
+                                </div>
+                            </a>
+
+                            <a href="tel:+91-9177800030" class="contact-channel-card">
+                                <div class="channel-icon-box"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <span class="channel-label-text block text-neutral-500 text-xs uppercase tracking-wider">Call / WhatsApp</span>
+                                    <span class="channel-val-text font-semibold text-white">+91 9177800030</span>
+                                </div>
+                            </a>
+
+                            <div class="contact-channel-card no-hover">
+                                <div class="channel-icon-box"><i class="fa-solid fa-map-location-dot"></i></div>
+                                <div>
+                                    <span class="channel-label-text block text-neutral-500 text-xs uppercase tracking-wider">Location</span>
+                                    <span class="channel-val-text font-semibold text-white">Jayashankar (Bhupalapally), Telangana, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper-panel glass-card">
+                        <form id="contact-form" class="space-y-6">
+                            <div class="form-group flex flex-col gap-2">
+                                <label for="form-name" class="text-xs uppercase tracking-widest text-neutral-500">Full Name</label>
+                                <input type="text" id="form-name" required placeholder="John Doe" class="form-input-field">
+                            </div>
+                            <div class="form-group flex flex-col gap-2">
+                                <label for="form-email" class="text-xs uppercase tracking-widest text-neutral-500">Email Address</label>
+                                <input type="email" id="form-email" required placeholder="john@example.com" class="form-input-field">
+                            </div>
+                            <div class="form-group flex flex-col gap-2">
+                                <label for="form-message" class="text-xs uppercase tracking-widest text-neutral-500">Message</label>
+                                <textarea id="form-message" rows="5" required placeholder="Describe your project or opportunity..." class="form-input-field"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-full justify-center" id="form-submit-btn">
+                                Send Message <i class="fa-solid fa-paper-plane ml-2"></i>
+                            </button>
+                            <div class="form-success-banner" id="form-success">
+                                <i class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>
+                                <span>Message sent successfully! I will reply shortly.</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer py-8 border-t border-white/5 bg-[#050505] text-center text-sm text-neutral-500">
+        <div class="container mx-auto px-6 md:px-12 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 Boddireddy Manudeep Reddy. All rights reserved.</p>
+            <div class="flex gap-4 socials-footer">
+                <a href="https://github.com/Manudeep982" target="_blank" rel="noopener noreferrer" class="hover:text-white"><i class="fa-brands fa-github text-lg"></i></a>
+                <a href="https://www.linkedin.com/in/manudeepreddy-boddireddy-8b5960302/" target="_blank" rel="noopener noreferrer" class="hover:text-white"><i class="fa-brands fa-linkedin-in text-lg"></i></a>
+                <a href="https://leetcode.com/u/Manudeep12/" target="_blank" rel="noopener noreferrer" class="hover:text-white"><i class="fa-solid fa-code text-lg"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Navigation Overlay Menu -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+        <div class="mobile-menu-box flex flex-col gap-6">
+            <button class="mobile-menu-close-btn" id="mobile-menu-close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <a href="#about" class="mobile-menu-link">About</a>
+            <a href="#skills" class="mobile-menu-link">Skills</a>
+            <a href="#experience" class="mobile-menu-link">Experience</a>
+            <a href="#projects" class="mobile-menu-link">Projects</a>
+            <a href="#certifications" class="mobile-menu-link">Certifications</a>
+            <a href="#contact" class="mobile-menu-link">Contact</a>
+            <a href="https://drive.google.com/file/d/1jEpOAuZWEbHrAL5JP1ensjmD8tRL36Gh/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="mobile-resume-btn mt-4">Credentials ↗</a>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
